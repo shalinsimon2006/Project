@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Withdraw Money</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="create.html">Create Account</a>
+    <a href="deposit.html">Deposit</a>
+    <a href="transfer.html">Transfer</a>
+    <a href="history.html">History</a>
+    <a href="view.html">View Account</a>
+</nav>
+
+<div class="container">
+    <h2>Withdraw Money</h2>
+    <form method="post" action="/withdraw">
+        <label>Account Number:</label>
+        <input type="text" name="accountNumber" required>
+        <label>Amount:</label>
+        <input type="number" name="amount" step="0.01" required>
+        <button type="submit">Withdraw</button>
+    </form>
+</div>
+</body>
+</html>
